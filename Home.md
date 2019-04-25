@@ -1,0 +1,1 @@
+This is a public wiki with notes for the DCMI Application Profile Initiative.
